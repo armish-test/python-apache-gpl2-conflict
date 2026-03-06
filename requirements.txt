@@ -1,0 +1,11 @@
+# Core dependencies
+requests>=2.28.0
+flask>=3.0.0
+pydantic>=2.0.0
+
+# This one is GPL-2.0 — incompatible with Apache-2.0
+mysql-connector-python>=8.0.0
+
+# More permissive deps
+click>=8.0.0
+rich>=13.0.0
